@@ -1,0 +1,23 @@
+# Ignore batch data folders (datasets)
+Batches/
+
+# Ignore large data files
+*.txt
+
+# Ignore model files
+*.pt
+*.pth
+*.keras
+*.h5
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
